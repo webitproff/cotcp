@@ -1,9 +1,7 @@
 # cotcp
 "CotCP" - Theme Cotonti Control Panel
 
-<img src="https://raw.githubusercontent.com/webitproff/cotcp/refs/heads/main/cotcp-01.png" alt="Cotonti CMF">
 
-<img src="https://raw.githubusercontent.com/webitproff/cotcp/refs/heads/main/cotcp-02.png" alt="Cotonti CMF">
 
 # Cotonti Siena Admin Theme - CotCP
 
