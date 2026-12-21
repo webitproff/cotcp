@@ -5,7 +5,7 @@
 
 # Cotonti Siena Admin Theme - CotCP
 
-A minimalist admin panel theme for CMF Cotonti Siena v.0.9.26, built with Bootstrap 5.3.6. Supports both "dark" and "light" modes for a clean and modern user experience.
+A minimalist admin panel theme for CMF Cotonti Siena v.1+, built with Bootstrap 5.3.6. Supports both "dark" and "light" modes for a clean and modern user experience.
 ---
 > 
 > 
